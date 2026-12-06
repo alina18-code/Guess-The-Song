@@ -1,69 +1,92 @@
-# 🎵 Emoji Song Guessing Game
+# Emoji Song Guessing Game
 
-Guess popular Hindi songs from emoji clues. Each round gives you a rebus, a short
-non-spoiler meaning, and an optional hint if you get stuck.
+A simple command-line quiz for testing how well you can identify popular Hindi songs from emoji clues, short meanings, and optional hints.
+
+## Overview
+
+The game presents a randomized selection of songs and shows:
+
+- Emoji clues for the song
+- A short clue or meaning
+- A hint that can be revealed on request
+
+Enter a song title to earn points. Type `hint` for another clue or `exit` to finish the game.
 
 ## Features
 
-- 99 songs across romantic, dance, emotional, classic, and recent hits
-- A randomized order each time you play
-- Optional hints and a running score
-- No third-party Python packages required
+- 99 songs across romantic, dance, emotional, classic, and recent categories
+- Randomized song order
+- Optional hints
+- Running score
+- Case-insensitive answer matching
+- No external Python packages required
 
-## Run the game
+## Requirements
 
-1. Install Python 3.
-2. Open a terminal in this project folder.
-3. Start the game:
+- Python 3.8 or later
 
-   ```bash
-   python main.py
-   ```
+## Getting Started
 
-Enter the song title to answer. Type `hint` to reveal a clue or `exit` to stop
-and see your score. Song titles are matched without regard to capitalization
-and with surrounding spaces ignored.
+Clone or download this repository, open a terminal in the project folder, and run:
 
-## Add or edit songs
+```bash
+python main.py
+```
 
-Songs are stored in [`song_data.py`](./song_data.py). Add an entry to
-`Songs_dict` using the song title as the key:
+### Example
+
+```text
+Guess the song!
+Emojis: 🌙 ⏳
+Meaning: lambi raaton ki
+Your Guess: hint
+Hint: Shershaah
+```
+
+When prompted:
+
+- Enter the song title to answer
+- Enter `hint` to reveal the hint
+- Enter `exit` to end the game and display the final score
+
+## Project Structure
+
+```text
+.
+├── main.py           # Game loop, input, hints, and score
+├── song_data.py      # Song titles, emojis, meanings, and hints
+├── tests/
+│   └── test_song_data.py
+├── README.md
+└── LICENSE
+```
+
+## Customize the Song Data
+
+Songs are stored in `Songs_dict` in `song_data.py`. Add or edit an entry using the song title as the key:
 
 ```python
 "Example Song": {
     "emojis": "🌧️ 🎶",
-    "meanings": "A reflective tune for a rainy evening",
-    "hint": "A clue about the film or artist"
+    "meanings": "Rain and music bring old memories closer",
+    "hint": "A romantic film released in 2010"
 }
 ```
 
-Keep the meaning broad so it helps without giving away the title. Hints should
-also avoid repeating the answer. Run the data checks after editing:
+Keep each entry concise and avoid repeating the song title in the meaning or hint.
+
+## Testing
+
+Run all tests from the project directory:
 
 ```bash
 python -m unittest discover -s tests
 ```
 
-## Push to GitHub
+The tests verify that songs contain non-empty clue fields and that the dataset contains 99 songs.
 
-Create an empty repository on GitHub, then run these commands from the project
-folder (replace the URL with your repository's URL):
+## License
 
-```bash
-git init
-git add main.py song_data.py README.md .gitignore tests
-git commit -m "Prepare emoji song guessing game"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-git push -u origin main
-```
+This project is licensed under the [MIT License](LICENSE).
 
-The `.gitignore` excludes Python cache files and virtual environments.
-
-## Ideas for future improvements
-
-- Accept common alternate spellings and minor typos in song titles.
-- Add a skip option, difficulty levels, and a configurable number of rounds.
-- Add tests for gameplay and validate song metadata as the dataset grows.
-- Confirm song titles, film associations, and emoji clues against reliable
-  sources; add a license and attribution before redistributing the dataset.
+Song titles, artist names, film names, and other third-party names belong to their respective owners. Use and redistribution of the project code does not grant any rights to associated trademarks or copyrighted media.
