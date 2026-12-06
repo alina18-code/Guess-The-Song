@@ -23,7 +23,7 @@ Songs_dict = {
     "Tere Liye": {"emojis": "🫵 🎁", "meanings": "sirf tere liye", "hint": "Veer-Zaara"},
 
     # ── PARTY / DANCE ANTHEMS ────────────────────────────
-    "Chaiyya Chaiyya": {"emojis": "🌳 ☀️ 💃", "meanings": "train par naach", "hint": "Dil Se"},
+    "Chaiyya Chaiyya": {"emojis": "🌳 ☀️ 💃", "meanings": "train par ", "hint": "Dil Se"},
     "Badtameez Dil": {"emojis": "😈 ❤️", "meanings": "badtameez dil hai", "hint": "Yeh Jawaani Hai Deewani"},
     "Balam Pichkari": {"emojis": "💦 🎨", "meanings": "holi rang masti", "hint": "Yeh Jawaani Hai Deewani"},
     "London Thumakda": {"emojis": "🇬🇧 💃", "meanings": "London punjabi dance", "hint": "Queen"},
@@ -45,8 +45,8 @@ Songs_dict = {
     "Bijlee Bijlee": {"emojis": "⚡ ⚡", "meanings": "bijlee bijlee nasha", "hint": "Bijlee Bijlee Music Video"},
 
     # ── SAD / EMOTIONAL ──────────────────────────────────
-    "Judaai": {"emojis": "💔 ✈️ 😢", "meanings": "judai ka dard", "hint": "Badlapur"},
-    "Alvida": {"emojis": "👋 😢", "meanings": "aakhri alvida", "hint": "Life in a Metro"},
+    "Judaai": {"emojis": "💔 ✈️ 😢", "meanings": "dooriyon ka dard", "hint": "Badlapur"},
+    "Alvida": {"emojis": "👋 😢", "meanings": "aakhri goodbye", "hint": "Life in a Metro"},
     "Woh Lamhe": {"emojis": "💭 ⏳", "meanings": "woh lamhe yaad", "hint": "Zeher"},
     "Aadat": {"emojis": "🔄 💔", "meanings": "aadat ka dard", "hint": "Kalyug"},
     "Phir Le Aya Dil": {"emojis": "🔁 ❤️ 😔", "meanings": "dil phir aya", "hint": "Barfi"},
@@ -55,9 +55,9 @@ Songs_dict = {
     "Ik Vaari Aa": {"emojis": "1️⃣ 🔁 🙏", "meanings": "ik vaari milna", "hint": "Raazi"},
     "Lut Gaye": {"emojis": "😩 💸", "meanings": "lut gaya dil", "hint": "Lut Gaye Music Video"},
     "Tujhe Bhula Diya": {"emojis": "🫵 🗑️ 💔", "meanings": "tujhe bhula diya", "hint": "Anjaana Anjaani"},
-    "Ae Dil Hai Mushkil": {"emojis": "❤️ 🥀", "meanings": "ae dil mushkil", "hint": "Ae Dil Hai Mushkil"},
+    "Ae Dil Hai Mushkil": {"emojis": "❤️ 🥀", "meanings": "adhura pyar dard", "hint": "Ae Dil Hai Mushkil"},
     "Tum Ho": {"emojis": "🫵 ✨", "meanings": "tum ho mera", "hint": "Rockstar"},
-    "Kun Faya Kun": {"emojis": "✨ 🙏 🕌", "meanings": "kun faya kun", "hint": "Rockstar"},
+    "Kun Faya Kun": {"emojis": "✨ 🙏 🕌", "meanings": "sufi dua sukoon", "hint": "Rockstar"},
     "Jag Soona Soona Lage": {"emojis": "🌍 💔", "meanings": "jag suna lage", "hint": "Om Shanti Om"},
     "Main Agar Kahoon": {"emojis": "🙋 💬 ❤️", "meanings": "main agar kahoon", "hint": "Om Shanti Om"},
     "Iktara": {"emojis": "🪕 ✨", "meanings": "iktara ki awaaz", "hint": "Wake Up Sid"},
@@ -68,18 +68,18 @@ Songs_dict = {
 
     # ── 90s & 2000s LEGENDS ──────────────────────────────
     "Dilwale Dulhania Le Jayenge": {"emojis": "💓 👰 🏃", "meanings": "dilwale dulhaniya le jaaye", "hint": "Dilwale Dulhania Le Jayenge"},
-    "Kuch Kuch Hota Hai": {"emojis": "💫 💫 ❤️", "meanings": "kuch kuch hota hai", "hint": "Kuch Kuch Hota Hai"},
+    "Kuch Kuch Hota Hai": {"emojis": "💫 💫 ❤️", "meanings": "dosti se pyar", "hint": "Kuch Kuch Hota Hai"},
     "Dil To Pagal Hai": {"emojis": "❤️ 🤪", "meanings": "pagal dil romance", "hint": "Dil To Pagal Hai"},
-    "Kaho Naa Pyaar Hai": {"emojis": "🗣️ 💬 💘", "meanings": "kaho naa pyaar hai", "hint": "Kaho Naa Pyaar Hai"},
+    "Kaho Naa Pyaar Hai": {"emojis": "🗣️ 💬 💘", "meanings": "pyar ka izhaar", "hint": "Kaho Naa Pyaar Hai"},
     "Taal Se Taal Mila": {"emojis": "🥁 🎵", "meanings": "taal se taal", "hint": "Taal"},
     "Dola Re Dola": {"emojis": "💃 🔄 💃", "meanings": "dola re dola", "hint": "Devdas"},
     "Jai Ho": {"emojis": "🙌 🏆 🎉", "meanings": "jai ho jeet", "hint": "Slumdog Millionaire"},
-    "Aaja Nachle": {"emojis": "🙋‍♀️ ➡️ 💃", "meanings": "aaja nachle dance", "hint": "Aaja Nachle"},
+    "Aaja Nachle": {"emojis": "🙋‍♀️ ➡️ 💃", "meanings": "stage par dance", "hint": "Aaja Nachle"},
     "Dard E Disco": {"emojis": "💔 🕺", "meanings": "dard ka disco", "hint": "Om Shanti Om"},
     "Main Tera Boyfriend": {"emojis": "🙋‍♂️ 👫 ❤️", "meanings": "main tera boyfriend", "hint": "Raabta"},
     "Zindagi Na Milegi Dobara": {"emojis": "🌍 ❌ 🔁", "meanings": "zindagi ek baar", "hint": "Zindagi Na Milegi Dobara"},
-    "Dil Dhadakne Do": {"emojis": "❤️ 💓 🌊", "meanings": "dil dhadakne do", "hint": "Dil Dhadakne Do"},
-    "Bhaag Milkha Bhaag": {"emojis": "🏃 💨 🏅", "meanings": "bhaag milkha bhaag", "hint": "Bhaag Milkha Bhaag"},
+    "Dil Dhadakne Do": {"emojis": "❤️ 💓 🌊", "meanings": "cruise par dil", "hint": "Dil Dhadakne Do"},
+    "Bhaag Milkha Bhaag": {"emojis": "🏃 💨 🏅", "meanings": "race ka hausla", "hint": "Bhaag Milkha Bhaag"},
     "Guzaarish": {"emojis": "🙏 💔", "meanings": "dil ki guzaarish", "hint": "Guzaarish"},
     "Kya Hua Tera Wada": {"emojis": "❓ 🤝 💔", "meanings": "tera vaada kya hua", "hint": "Hum Kisise Kum Nahin"},
     "Tumhi Ho Bandhu": {"emojis": "🫵 ✅ 🫂", "meanings": "tumhi ho bandhu", "hint": "Cocktail"},
@@ -88,7 +88,7 @@ Songs_dict = {
     "Ilahi": {"emojis": "🙏 🌌", "meanings": "ilahi azad safar", "hint": "Yeh Jawaani Hai Deewani"},
 
     # ── TRENDING 2024-2026 ────────────────────────────────
-    "Aaj Ki Raat": {"emojis": "🌙 ✨ 💃", "meanings": "aaj ki raat", "hint": "Stree 2"},
+    "Aaj Ki Raat": {"emojis": "🌙 ✨ 💃", "meanings": "raat ka jashn", "hint": "Stree 2"},
     "Tauba Tauba": {"emojis": "🙅‍♂️ 🕺 💨", "meanings": "tauba tauba khumar", "hint": "Bad Newz"},
     "Sajni": {"emojis": "👰 🎶 ❤️", "meanings": "sajni ki yaad", "hint": "Laapataa Ladies"},
     "Tumhare Hi Rahenge Hum": {"emojis": "🫂 ♾️ 💍", "meanings": "tumhare hi rahenge", "hint": "Stree 2"},
@@ -98,14 +98,14 @@ Songs_dict = {
     "Aayi Nai": {"emojis": "🚫 👰 💃", "meanings": "aayi nai dulhan", "hint": "Stree 2"},
     "Mere Mehboob": {"emojis": "✨ 👫 💖", "meanings": "mere mehboob mera", "hint": "Vicky Vidya Ka Woh Wala Video"},
     "Tainu Khabar Nahi": {"emojis": "🤫 🍃 👣", "meanings": "tainu khabar nahi", "hint": "Munjya"},
-    "Apna Time Aayega": {"emojis": "⏰ ✅ 💪", "meanings": "apna time aayega", "hint": "Gully Boy"},
-    "Mere Gully Mein": {"emojis": "🏘️ 🎤", "meanings": "meri gully ka rap", "hint": "Gully Boy"},
-    "Dil Ka Telephone": {"emojis": "❤️ 📞", "meanings": "dil ka telephone", "hint": "Dream Girl"},
+    "Apna Time Aayega": {"emojis": "⏰ ✅ 💪", "meanings": "sapna sach hoga", "hint": "Gully Boy"},
+    "Mere Gully Mein": {"emojis": "🏘️ 🎤", "meanings": "gully ka rap", "hint": "Gully Boy"},
+    "Dil Ka Telephone": {"emojis": "❤️ 📞", "meanings": "dil ki call", "hint": "Dream Girl"},
     "Baarish": {"emojis": "🌧️ ❤️", "meanings": "baarish ka pyar", "hint": "Half Girlfriend"},
     "Tenu Lehenga": {"emojis": "👗 😍", "meanings": "lehenga ka deewana", "hint": "Tenu Lehenga Music Video"},
     "Genda Phool": {"emojis": "🌼 💛", "meanings": "genda phool hasi", "hint": "Genda Phool Music Video"},
     "Naina Da Kya Kasoor": {"emojis": "👁️ ❓ 😢", "meanings": "naino ka kasoor", "hint": "Andhadhun"},
     "Enna Sona": {"emojis": "✨ 😍", "meanings": "enna sona pyar", "hint": "OK Jaanu"},
     "Main Rang Sharbaton Ka": {"emojis": "🎨 🍹", "meanings": "rang sharbat ka", "hint": "Phata Poster Nikhla Hero"},
-    "Tere Sang Yaara": {"emojis": "🫵 🤝 ⭐", "meanings": "tere sang yaar", "hint": "Rustom"}
+    "Tere Sang Yaara": {"emojis": "🫵 🤝 ⭐", "meanings": "sang jeevan bhar", "hint": "Rustom"}
 }
