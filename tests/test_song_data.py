@@ -17,6 +17,13 @@ class SongDataTests(unittest.TestCase):
                 self.assertNotIn(title.casefold(), song["meanings"].casefold())
                 self.assertNotIn(title.casefold(), song["hint"].casefold())
 
+    def test_meanings_use_two_or_three_words(self):
+        for title, song in Songs_dict.items():
+            with self.subTest(title=title):
+                word_count = len(song["meanings"].split())
+                self.assertGreaterEqual(word_count, 2)
+                self.assertLessEqual(word_count, 3)
+
     def test_dataset_contains_99_songs(self):
         self.assertEqual(len(Songs_dict), 99)
 
